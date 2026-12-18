@@ -1,11 +1,6 @@
 {
-  "updated_at": "2026-12-17T19:45:23.059527+01:00",
+  "updated_at": "2026-12-18T17:53:25.001138+01:00",
   "days": [
-    {
-      "date": "2026-12-11",
-      "active": false,
-      "windows": []
-    },
     {
       "date": "2026-12-12",
       "active": false,
@@ -33,6 +28,16 @@
     },
     {
       "date": "2026-12-17",
+      "active": false,
+      "windows": []
+    },
+    {
+      "date": "2026-12-18",
+      "active": false,
+      "windows": []
+    },
+    {
+      "date": "2026-12-19",
       "active": false,
       "windows": []
     }
